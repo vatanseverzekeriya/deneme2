@@ -1,0 +1,14 @@
+{
+  "appId": "com.icytower.mobile",
+  "appName": "Icy Tower",
+  "webDir": "www",
+  "android": {
+    "buildOptions": {
+      "keystorePath": "",
+      "keystoreAlias": ""
+    }
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

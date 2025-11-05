@@ -1,0 +1,30 @@
+{
+  "name": "icy-tower-mobile",
+  "version": "1.0.0",
+  "description": "Icy Tower mobile game clone",
+  "main": "index.html",
+  "scripts": {
+    "build": "echo 'No build needed for static HTML'",
+    "android:add": "npx cap add android",
+    "android:sync": "npx cap sync android",
+    "android:open": "npx cap open android",
+    "android:build": "npx cap sync android && cd android && ./gradlew assembleDebug",
+    "android:release": "npx cap sync android && cd android && ./gradlew assembleRelease"
+  },
+  "keywords": [
+    "game",
+    "phaser",
+    "mobile",
+    "icy-tower"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@capacitor/android": "^5.5.1",
+    "@capacitor/cli": "^5.5.1",
+    "@capacitor/core": "^5.5.1"
+  },
+  "devDependencies": {
+    "jimp": "^1.6.0"
+  }
+}

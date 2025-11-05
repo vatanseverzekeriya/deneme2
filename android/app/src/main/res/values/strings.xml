@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Icy Tower</string>
+    <string name="title_activity_main">Icy Tower</string>
+    <string name="package_name">com.icytower.mobile</string>
+    <string name="custom_url_scheme">com.icytower.mobile</string>
+</resources>
